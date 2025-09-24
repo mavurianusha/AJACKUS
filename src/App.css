@@ -1,38 +1,105 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app-root{
   min-height: 100vh;
+  background:linear-gradient(180deg,var(--bg),#fff) ;
+  margin: 10px;
+  
+}
+
+.topbar{
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  margin-bottom:12px ;
+  justify-content: space-between;
+ 
+}
+
+.heading{
+  margin: 3px;
+  font-size: 30px;
+  font-family: "Roboto";
+  color: black;
+  font-weight: bold;
+  
+}
+
+.para{
+  margin: 3px;
+  font-family:"Roboto";
+  font-size: 14px;
+  color: rgb(180, 178, 178);
+  
+}
+
+.actions{
+  display: flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 12px;
+  
+}
+
+.btn{
+  padding :8px,16px;
+  border-radius: 8px;
+  border:none;
+  font-family:"Roboto" ;
+  cursor: pointer;
+  background-color:blue;
+  transition: background 0.2s;
+  height: 6vh;
+  width:12vh;
   color: white;
 }
+.filter-btn {
+      
+      align-items: center;
+      margin: 2px;
+      padding: 8px 12px;
+      font-size: 14px;
+      font-weight: 500;
+      background: #f19d9d;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      cursor: pointer;
+      color: #1f2937; /* dark gray */
+      transition: all 0.2s ease-in-out;
+    }
 
-.App-link {
-  color: #61dafb;
+.filter-btn svg {
+      width: 12px;
+      height: 12px;
+}  
+
+.controls {
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:8px
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.search{
+  flex:1;
+  padding:8px;
+  border-radius:6px;
+  border:1px solid #ddd;
 }
+
+.control-right{
+  display:flex;
+  align-items:center;
+  gap:8px
+}
+
+.filters-panel{
+  display:flex;
+  flex-direction:column;
+  font-size:13px
+}
+.table-wrap{
+  background:var(--card);
+  padding:12px;
+  border-radius:8px;
+  box-shadow:0 1px 3px rgba(0,0,0,0.04)
+}
+
+
